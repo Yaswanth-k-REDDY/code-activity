@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0088-merge-sorted-array) |
+| [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
