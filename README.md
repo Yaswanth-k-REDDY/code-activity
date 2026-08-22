@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0283-move-zeroes) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -51,12 +54,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
