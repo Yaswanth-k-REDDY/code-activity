@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0628-maximum-product-of-three-numbers) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
 ## Linked List
 |  |
@@ -116,4 +118,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
