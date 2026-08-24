@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 ## Math
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
+| [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 ## Hash Table
 |  |
 | ------- |
