@@ -13,11 +13,8 @@ class Solution {
                     return true;
                 }
             }
-
-            // Store latest index
             map.put(nums[i], i);
         }
-
         return false;
     }
 }
