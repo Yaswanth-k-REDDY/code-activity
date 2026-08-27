@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0303-range-sum-query-immutable) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -130,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0303-range-sum-query-immutable) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
