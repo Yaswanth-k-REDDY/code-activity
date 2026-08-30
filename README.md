@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0628-maximum-product-of-three-numbers) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0455-assign-cookies) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Quicksort
 |  |
 | ------- |
