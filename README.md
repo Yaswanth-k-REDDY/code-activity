@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
