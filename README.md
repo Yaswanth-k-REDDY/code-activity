@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3875-construct-uniform-parity-array-i) |
@@ -216,4 +217,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0496-next-greater-element-i) |
+## Matrix
+|  |
+| ------- |
+| [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
+## Enumeration
+|  |
+| ------- |
+| [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 <!---LeetCode Topics End-->
