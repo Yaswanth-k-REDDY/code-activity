@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0628-maximum-product-of-three-numbers) |
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
+| [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 ## Enumeration
 |  |
