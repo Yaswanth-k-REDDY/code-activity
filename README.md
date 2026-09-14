@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0455-assign-cookies) |
+| [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0561-array-partition) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 ## Enumeration
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Counting Sort
 |  |
@@ -279,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0836-rectangle-overlap) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 <!---LeetCode Topics End-->
