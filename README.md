@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0628-maximum-product-of-three-numbers) |
+| [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## String
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
