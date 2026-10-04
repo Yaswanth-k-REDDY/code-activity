@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
+| [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
 | [0940-distinct-subsequences-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0940-distinct-subsequences-ii) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0561-array-partition) |
+| [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0032-longest-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0496-next-greater-element-i) |
+| [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -304,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
