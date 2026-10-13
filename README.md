@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0125-valid-palindrome) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
