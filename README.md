@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0628-maximum-product-of-three-numbers) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3498-reverse-degree-of-a-string) |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0125-valid-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
