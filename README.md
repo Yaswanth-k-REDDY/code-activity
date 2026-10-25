@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0682-baseball-game) |
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
+| [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1480-running-sum-of-1d-array) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
+| [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 | [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 ## Enumeration
 |  |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
+| [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Counting Sort
 |  |
@@ -393,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
+| [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 ## Combinatorics
 |  |
 | ------- |
@@ -412,4 +416,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Union-Find
+|  |
+| ------- |
+| [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 <!---LeetCode Topics End-->
