@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3483-unique-3-digit-even-numbers) |
 | [3524-find-x-value-of-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3524-find-x-value-of-array-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3875-construct-uniform-parity-array-i) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 | [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Enumeration
 |  |
 | ------- |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Counting Sort
 |  |
 | ------- |
@@ -397,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Combinatorics
 |  |
 | ------- |
@@ -420,4 +424,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 <!---LeetCode Topics End-->
