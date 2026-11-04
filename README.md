@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
+| [0093-restore-ip-addresses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0093-restore-ip-addresses) |
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0125-valid-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0022-generate-parentheses) |
+| [0093-restore-ip-addresses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0093-restore-ip-addresses) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
 ## Binary Indexed Tree
 |  |
