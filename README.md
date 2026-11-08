@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1470-shuffle-the-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1470-shuffle-the-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0169-majority-element) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [0835-image-overlap](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 | [3127-make-a-square-with-the-same-color](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3127-make-a-square-with-the-same-color) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Counting Sort
@@ -416,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0463-island-perimeter) |
 | [1096-brace-expansion-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Combinatorics
 |  |
@@ -441,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Newton's Method
 |  |
