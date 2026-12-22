@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
 | [0119-pascals-triangle-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -463,4 +465,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
