@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0389-find-the-difference) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0575-distribute-candies) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0093-restore-ip-addresses) |
 | [0115-distinct-subsequences](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0125-valid-palindrome) |
+| [0389-find-the-difference](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0389-find-the-difference) |
 | [0678-valid-parenthesis-string](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0678-valid-parenthesis-string) |
 | [0804-unique-morse-code-words](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0804-unique-morse-code-words) |
 | [0856-score-of-parentheses](https://github.com/Yaswanth-k-REDDY/code-activity/tree/master/0856-score-of-parentheses) |
